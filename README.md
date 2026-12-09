@@ -8,11 +8,11 @@ A step-by-step playbook for a solo developer with $0 upfront capital and an AI c
 
 ## The playbook
 
-> 1. Upwork: search "Shopify checkout bug", list 10 store owners whose checkout double-charges.
-> 2. Free Shopify dev store: reproduce the bug, fix it with your AI assistant, record a 60-second Loom proof.
-> 3. Message each owner: "Your checkout is double-charging customers. I fixed the same bug - 60-second proof here. $150 flat, paid on delivery, I start today."
-> 4. First yes: fix it live via a collaborator account, test with a $1 order, invoice $150 by Stripe payment link.
+> 1. Upwork: search "Shopify checkout double charge", shortlist 10 store owners whose checkout charges customers twice.
+> 2. Free Shopify dev store: reproduce the bug, fix it with your AI assistant, record a 60-second Loom video proving the fix.
+> 3. Message each owner: "Your checkout charges customers twice. I fixed the same bug — 60-second proof here. $150 flat, paid on delivery, I start today."
+> 4. First yes: fix it live through a collaborator account, test with a $1 order, invoice $150 via a Stripe payment link.
 > 5. Repeat steps 3-4 with the next two owners at $175 each.
 > 6. 72 hours total: $150 + $175 + $175 = $500, paid on completion, $0 spent.
 
-One path, one buyer, one bug, repeated three times. The demand is already listed on Upwork, the buyer is a store owner losing money to a double-charge bug, and the fix is a small provable patch.
+One buyer, one bug, one price, done three times: the demand is already listed on Upwork, the fix is proven on video before anyone pays, and the same two steps repeat at a higher price until the total hits $500.
